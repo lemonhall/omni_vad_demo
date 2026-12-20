@@ -147,3 +147,7 @@ mkcert -key-file key.pem -cert-file cert.pem localhost 127.0.0.1 ::1 你的IP地
 - 使用WebAPI SpeechSynthesis作为备用语音合成
 - 后端使用FastAPI和Uvicorn
 - 使用OpenAI兼容方式调用阿里云千问模型
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
